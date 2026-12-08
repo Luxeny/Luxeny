@@ -12,13 +12,4 @@
 <br>
 
 <a href="https://luxeny.github.io">Portfolio</a>&nbsp;&nbsp;&nbsp;・&nbsp;&nbsp;&nbsp;<a href="https://plusvibestudio.ru">+VibeStudio</a>&nbsp;&nbsp;&nbsp;・&nbsp;&nbsp;&nbsp;<a href="https://t.me/luxeny">Telegram</a>
-
-<br><br>
-
-<sub>─────&nbsp;&nbsp;projects&nbsp;&nbsp;─────</sub>
-
-<br>
-
-<a href="https://plusvibestudio.ru/projects/pngtube-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pngtube-dark.png"><img src="assets/card-pngtube-light.png" alt="PNGTube Studio" width="48%"></picture></a>&nbsp;&nbsp;<a href="https://fatecards.ru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fatecards-dark.png"><img src="assets/card-fatecards-light.png" alt="Fate Cards" width="48%"></picture></a>
-
 </div>
